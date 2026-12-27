@@ -42,6 +42,7 @@ Ever wanted to know what was out in space? Trillions of objects just out there, 
 | YOLO (pretrained object detection) | First attempt at ball detection; replaced with OpenCV logic because it ran better on the Raspberry Pis. Not in the current code. |
 | Shree K. Nayar's computer vision lectures (Columbia) | Taught me the camera calibration and triangulation concepts used in the tracker. |
 | Claude Code | Helped turn the tracking math into software, configure the ball detector, debug problems, plan the project, manage version control, and draft the reviewed documentation. |
+| GitHub Copilot | Helped with some README edits, which I reviewed. |
 
 # NOCTIS Imaging:
 
@@ -70,3 +71,4 @@ Ever wanted to know what was out in space? Trillions of objects just out there, 
 | Cloudflare Workers, R2, and rclone | Serve the website and host/sync its exported image data. |
 | Python, JupyterLab, Bash, curl, Git, and GitHub | Support development, notebook-based experiments, environment setup, scripts, and version control. |
 | Claude Code | Helped scale tested Jupyter notebooks into the full pipeline, debug and plan the project, and write documentation. |
+| GitHub Copilot | Helped with some README edits, which I reviewed. |
