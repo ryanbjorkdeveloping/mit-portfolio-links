@@ -18,7 +18,7 @@ Ever wanted to know what was out in space? Trillions of objects just out there, 
 
 # Volleyball Computer Vision Tracker:
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/ryanbjorkdeveloping/Volleyball-Computer-Vision-Tracker"><img alt="GitHub Repository" src="https://shieldcn.dev/badge/Github Repository.svg?color=636363" /></a>
 </p>
 
@@ -29,7 +29,7 @@ Ever wanted to know what was out in space? Trillions of objects just out there, 
 
 # NOCTIS Imaging:
 
-<p align="center">
+<p align="left">
   <a href="https://noctisimaging.com"><img alt="Website Link" src="https://shieldcn.dev/badge/Website Link.svg" /></a>
   <a href="https://github.com/ryanbjorkdeveloping/noctis-imaging-website"><img alt="GitHub Repository" src="https://shieldcn.dev/badge/Github Repository.svg?color=636363" /></a>
 </p>
