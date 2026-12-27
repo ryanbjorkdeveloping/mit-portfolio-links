@@ -50,5 +50,21 @@ Ever wanted to know what was out in space? Trillions of objects just out there, 
 
 | What's Used | What it does |
 | --- | --- |
-|  |  |
-|  |  |
+| Zwicky Transient Facility (ZTF) images via IRSA | Public telescope science, reference, and difference images used to identify changes in the sky over time. |
+| braai (pretrained VGG6 CNN) | Scores detections as likely real astronomical sources or image-subtraction artifacts. |
+| ALeRCE stamp classifier (pretrained CNN) | Classifies astronomical objects from image cutouts. |
+| ALeRCE light-curve classifier (pretrained random forest) | Classifies sources from how their brightness changes over time. |
+| DeepStreaks (pretrained CNNs) | Scores streak-shaped detections to help identify fast-moving objects. |
+| ztfquery, Astropy, reproject, and photutils | Download and read survey images, align them on a common sky grid, detect sources, and measure their properties. |
+| ois and PyZOGY | Provide image-subtraction methods for comparing sky exposures and revealing changes. |
+| NumPy, SciPy, pandas, and scikit-image | Support numerical calculations, image processing, data tables, and source deblending. |
+| TensorFlow/Keras, h5py, and scikit-learn | Run pretrained classifiers, load their model weights, and evaluate classification results. |
+| OpenCV and Pillow | Support the separate close-up image detectors and cutout/image generation. |
+| ALeRCE, SkyBoT, JPL Horizons, SIMBAD, and Pan-STARRS | Supply classifications, known-object cross-checks, asteroid positions, catalog references, and star/galaxy information. |
+| astroquery, alerce, requests, and ephem | Connect to astronomy services and provide coordinates and metadata needed by lookups and classifiers. |
+| fastavro and cramjam | Read and process ZTF alert packets. |
+| SQLite | Stores survey detections, measurements, classifications, and moving-object tracks. |
+| HTML, CSS, JavaScript, Aladin Lite, WebGL2, Canvas, SVG, and Web Audio | Build the static site, interactive sky viewer, data visualizations, and sound features. |
+| Cloudflare Workers, R2, and rclone | Serve the website and host/sync its exported image data. |
+| Python, JupyterLab, Bash, curl, Git, and GitHub | Support development, notebook-based experiments, environment setup, scripts, and version control. |
+| Claude Code | Helped scale tested Jupyter notebooks into the full pipeline, debug and plan the project, and write documentation. |
